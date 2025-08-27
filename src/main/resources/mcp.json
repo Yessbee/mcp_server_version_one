@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "mcpServerVersionOne": {
+      "type": "stdio",
+      "command": "java",
+      "args": [
+        "-jar",
+        "D:/IdeaProjects/McpServerVersionOne/target/mcp_server_version_one-0.0.1-SNAPSHOT.jar",
+        "--spring.main.banner-mode=off",
+        "--logging.level.root=ERROR"
+      ]
+    }
+  }
+}
